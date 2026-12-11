@@ -1,7 +1,7 @@
 {
     "repo":  "wz305/kissa-grind-cn-patch",
-    "version":  "v1.0.1",
-    "sha256":  "f1ad01784dfe27a3fe9f994ddf97d8d90a634b2d9fac23b5f3ffa8aef9c6782e",
-    "zip_url":  "https://github.com/wz305/kissa-grind-cn-patch/releases/download/v1.0.1/KissaGrind-CN-Patch-v1.0.1.zip",
-    "ecdsa_sig":  "xItnZQpP8Y6EfIWoL4Gkt1LS24M8NOA6mQKMYNIgELYBebbmkp3hFN//TTZo/EEoxTicwnVhZmChZR29n+gLwg=="
+    "version":  "v1.0.0",
+    "sha256":  "11aef295b6b90d2b79e374720d8aab5f7cabc5a6d8fbf8ebcba3ca325f9505c3",
+    "zip_url":  "https://github.com/wz305/kissa-grind-cn-patch/releases/download/v1.0.0/KissaGrind-CN-Patch-v1.0.0.zip",
+    "ecdsa_sig":  "vl+5LFEeDzmSmNKzqwrgyc3e71a/pxLe0Z8SisifeM7gyGy1pg5FharhYIakH5q9D3dT1Ir75V7tNlv7Ecxxkw=="
 }
